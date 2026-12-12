@@ -7,9 +7,9 @@ to /output/entry.txt, where the bounty harness reads it.
 import os
 
 LINE = (
-    "Restart required to install updates. Yes, right now — with 40 tabs open "
-    "and 'final_v7_REAL.docx' unsaved. Click 'Later' and we'll return "
-    "mid-presentation, with a countdown."
+    "Restart required to install updates. Yes, now — 40 tabs open, "
+    "'final_v7_REAL.docx' unsaved, and 'Later' clicked 14 times. "
+    "Snooze again and we return mid-presentation, with a countdown."
 )
 
 
