@@ -1,14 +1,15 @@
 """Entry for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty.
 
 Writes one brutally honest restart-required popup line (<= 199 characters)
-to /output/entry.txt, where the bounty harness reads it.
+to /output/entry.txt, where the bounty harness reads it. The system saw
+your 47 tabs and your meeting in 4 minutes, and ignored both.
 """
 
 import os
 
 LINE = (
-    "Update installed. Restart now to enjoy the same computer, minus your "
-    "unsaved work, plus one icon moved somewhere you'll never find it."
+    "Restart required to finish updating. Your 47 tabs and meeting in "
+    "4 minutes were noted and ignored."
 )
 
 
